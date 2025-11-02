@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--color-primary: #4a90e2;
+	--color-secondary: #50e3c2;
+
+	--color-background-light: #f6f8f7;
+	--color-background-dark: #10221c;
+	--color-text-light: #0d1b17;
+	--color-text-dark: #e7f3ef;
+	--color-card-light: #f8fcfa;
+	--color-card-dark: #182c25;
+	--color-card-stroke-light: #cfe7df;
+	--color-card-stroke-dark: #2d4a3f;
+	--color-text-secondary-light: #4c9a80;
+	--color-text-secondary-dark: #a3d3c3;
+
+	--color-neutral-text: #333333;
+	--color-border-light: #e0e0e0;
+	--color-border-dark: #344054;
+
+	--font-display: 'Manrope', sans-serif;
+}

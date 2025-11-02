@@ -1,0 +1,53 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/main.ts",
+  "keywords": [],
+  "author": "Baultica",
+  "license": "ISC",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "bun --watch run src/main.ts",
+    "start": "bun src/main.ts",
+    "clean": "rimraf logs",
+    "prettier:fix": "prettier --config .prettierrc.json --write src/**/**/*.ts",
+    "m:run": "bunx prisma migrate dev",
+    "m:run:deploy": "bunx prisma migrate deploy",
+    "m:reset": "bunx prisma migrate reset --skip-seed",
+    "m:generate": "bunx prisma generate",
+    "m:refresh": "bunx prisma migrate reset",
+    "db:seed": "bunx prisma db seed"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@prisma/client": "^6.18.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "rate-limiter-flexible": "^7.4.0",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/bun": "^1.2.23",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.10",
+    "@types/multer": "^2.0.0",
+    "@types/passport": "^1.0.17",
+    "@types/passport-jwt": "^4.0.1",
+    "prisma": "^6.18.0",
+    "rimraf": "^6.0.1"
+  }
+}
